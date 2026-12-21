@@ -28,11 +28,13 @@ code,pre{font-family:"JetBrains Mono",monospace;font-size:.85em}
 :not(pre)>code{background:#798b9c33;border:1px solid #798b9c80;border-radius:5px;padding:0 .3em;font-weight:700;color:#2f4a63}
 .k{color:#2f4a63;font-weight:700}.s{color:#4d6b4f}
 @media(prefers-color-scheme:dark){:not(pre)>code,.k{color:#b5cce2}.s{color:#a9c4a6}}
+fieldset.q{display:block;min-width:0}fieldset.q legend{float:left;width:100%}fieldset.q label{display:block;clear:both;padding:.25rem 0;overflow-wrap:anywhere}.fb{clear:both;font-weight:600}
+details{width:100%}summary{cursor:pointer;display:flex;justify-content:space-between;gap:1rem}summary::after{content:"Show";font-size:.85rem;color:var(--soft)}details[open] summary::after{content:"Hide"}summary:focus-visible{outline:3px solid var(--main)}.in{padding-top:.5rem}
 </style></head><body>
 <nav><a class="btn" href="#home">Dashboard</a></nav>
 <main>
 <section id="home"><header class="hero"><h1>Course dashboard</h1><p>Pick a course. Each one has its own page.</p></header><ul class="list"><li class="row" style="--tint:#798b9c"><div><h3>Fabric modding</h3><p>Mods for Minecraft 1.20.1. Lesson 1.1 is open.</p></div><a class="btn" href="#fabric">Open course</a></li><li class="row" style="--tint:#96867c"><div><h3>NeoForge modding</h3><p>Template for a future course.</p></div><a class="btn" href="#neoforge">View template</a></li><li class="row" style="--tint:#7c8796"><div><h3>Forge modding</h3><p>Template for a future course.</p></div><a class="btn" href="#forge">View template</a></li><li class="row" style="--tint:#7b9188"><div><h3>Paper plugins</h3><p>Template for a future course on server plugins.</p></div><a class="btn" href="#paper">View template</a></li><li class="row" style="--tint:#8d8298"><div><h3>Data packs</h3><p>Template for a future course with no Java.</p></div><a class="btn" href="#datapacks">View template</a></li></ul></section>
-<section id="fabric" hidden><header class="hero" style="--tint:#798b9c"><h1>Fabric modding</h1><p>Send quiz answers and code in the course chat to unlock the next stage.</p></header><ul class="list"><li class="row" style="--tint:#798b9c"><div><h3>Module 1: Basics</h3><p>Lesson 1.1: Java essentials</p></div><a class="btn" href="#lesson-1-1">Start lesson</a></li><li class="row" style="--tint:#98a3ad"><div><h3>Module 2</h3><p>Finish the previous module first.</p></div><span>Locked</span></li><li class="row" style="--tint:#98a3ad"><div><h3>Module 3</h3><p>Finish the previous module first.</p></div><span>Locked</span></li><li class="row" style="--tint:#98a3ad"><div><h3>Module 4</h3><p>Finish the previous module first.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
+<section id="fabric" hidden><header class="hero" style="--tint:#798b9c"><h1>Fabric modding</h1><p>Finish each stage to unlock the next one.</p></header><ul class="list"><li class="row" style="--tint:#798b9c"><div><h3>Module 1: Basics</h3><p>Lesson 1.1: Java essentials</p></div><a class="btn" href="#lesson-1-1">Start lesson</a></li><li class="row"><details><summary><h3>Lesson 1.2: Classes</h3></summary><div class="in"><p>Finish Lesson 1.1 first.</p><a class="btn" href="#lesson-1-2a">Open lesson</a></div></details></li><li class="row" style="--tint:#98a3ad"><details><summary><h3>Module 2</h3></summary><div class="in"><p>Finish the previous module first.</p><span>Locked</span></div></details></li><li class="row" style="--tint:#98a3ad"><details><summary><h3>Module 3</h3></summary><div class="in"><p>Finish the previous module first.</p><span>Locked</span></div></details></li><li class="row" style="--tint:#98a3ad"><details><summary><h3>Module 4</h3></summary><div class="in"><p>Finish the previous module first.</p><span>Locked</span></div></details></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
 <section id="neoforge" hidden><header class="hero" style="--tint:#96867c"><h1>NeoForge modding</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#96867c"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#96867c"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#96867c"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
 <section id="forge" hidden><header class="hero" style="--tint:#7c8796"><h1>Forge modding</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#7c8796"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7c8796"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7c8796"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
 <section id="paper" hidden><header class="hero" style="--tint:#7b9188"><h1>Paper plugins</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#7b9188"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7b9188"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7b9188"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
@@ -486,13 +488,425 @@ code,pre{font-family:"JetBrains Mono",monospace;font-size:.85em}
 <p>A good method does one job, and its name says which. Use a verb for actions, such as <code>printReport</code>, and a question form for booleans, such as <code>isBroken</code>. Keep the parameter list short. If you find yourself copying a block of code and changing one number, turn the number into a parameter. If you need a comment to introduce a section of a long method, that section is probably a method of its own. A comment starting with <code>/**</code> above a method documents it, and IntelliJ shows that text when you hover over a call.</p>
 <h2>Try it</h2>
 <p>Write a method that returns the larger of two numbers without <code>Math.max</code>, a method that sums an array, and a <code>boolean</code> method that says whether a template item is broken. Call each with ordinary and edge values. Then read your <code>main</code> aloud: it should sound like a short summary of the program.</p>
-<p><strong>You have finished the articles.</strong> Reply “confirm” in the course chat to unlock the quiz.</p>
+<p><strong>You have finished the articles.</strong></p><a class="btn" href="#quiz-1-1" data-unlock="5">I’ve read everything, start the quiz</a>
 <a class="btn" href="#lesson-1-1d">Previous article</a></section>
+<section id="quiz-1-1" hidden><h1>Lesson 1.1 quiz</h1><ul class="bar"><li>Articles</li><li class="on">Quiz</li><li>Assignment</li><li>Overview</li></ul><p>All ten answers must be correct.</p><fieldset class="row q" data-a="586679" data-h="Think about what the JVM reads."><legend><b>1.</b> What does <code>javac</code> produce from your source code?</legend><label><input type="radio" name="q0" value="Bytecode in .class files"> Bytecode in .class files</label><label><input type="radio" name="q0" value="A new .java file"> A new .java file</label><label><input type="radio" name="q0" value="A running window"> A running window</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="857394" data-h="Look at the letter after the number."><legend><b>2.</b> Which type suits a block hardness written as <code>1.5f</code>?</legend><label><input type="radio" name="q1" value="int"> int</label><label><input type="radio" name="q1" value="double"> double</label><label><input type="radio" name="q1" value="float"> float</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="538935" data-h="Which direction does + work in?"><legend><b>3.</b> What prints? <code>System.out.println("Sum: " + 1 + 2);</code></legend><label><input type="radio" name="q2" value="Sum: 3"> Sum: 3</label><label><input type="radio" name="q2" value="Sum: 12"> Sum: 12</label><label><input type="radio" name="q2" value="A compile error"> A compile error</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="37332" data-h="Work one operator at a time and watch the types."><legend><b>4.</b> What is <code>7 / 2 * 2.0</code>?</legend><label><input type="radio" name="q3" value="7.0"> 7.0</label><label><input type="radio" name="q3" value="6.0"> 6.0</label><label><input type="radio" name="q3" value="6"> 6</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="583602" data-h="One option only asks whether they are the same object."><legend><b>5.</b> How do you check that two Strings hold the same text?</legend><label><input type="radio" name="q4" value="a == b"> a == b</label><label><input type="radio" name="q4" value="a = b"> a = b</label><label><input type="radio" name="q4" value="a.equals(b)"> a.equals(b)</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="307284" data-h="Does the right side get evaluated?"><legend><b>6.</b> <code>name</code> is null. What happens in <code>if (name != null &amp;&amp; name.length() &gt; 0)</code>?</legend><label><input type="radio" name="q5" value="The condition is false, with no crash"> The condition is false, with no crash</label><label><input type="radio" name="q5" value="NullPointerException"> NullPointerException</label><label><input type="radio" name="q5" value="It will not compile"> It will not compile</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="8452" data-h="Write down each value of i."><legend><b>7.</b> How many times does <code>for (int i = 1; i &lt; 10; i += 3)</code> run?</legend><label><input type="radio" name="q6" value="4"> 4</label><label><input type="radio" name="q6" value="9"> 9</label><label><input type="radio" name="q6" value="3"> 3</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="80754" data-h="What is the last valid index?"><legend><b>8.</b> A loop uses <code>i &lt;= slots.length</code> to read <code>slots[i]</code>. What goes wrong?</legend><label><input type="radio" name="q7" value="The first slot is skipped"> The first slot is skipped</label><label><input type="radio" name="q7" value="It reads past the end and throws"> It reads past the end and throws</label><label><input type="radio" name="q7" value="It never stops"> It never stops</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="754942" data-h="What exactly gets copied?"><legend><b>9.</b> A method does <code>n++; a[0]++;</code> on its parameters. You pass <code>n = 1</code> and <code>a = {1}</code>. What are <code>n</code> and <code>a[0]</code> afterwards?</legend><label><input type="radio" name="q8" value="2 and 2"> 2 and 2</label><label><input type="radio" name="q8" value="1 and 1"> 1 and 1</label><label><input type="radio" name="q8" value="1 and 2"> 1 and 2</label><p class="fb"></p></fieldset><fieldset class="row q" data-a="852537" data-h="Calculate each one with whole numbers."><legend><b>10.</b> You have 65 items in stacks of 64. Which expression gives the stacks needed?</legend><label><input type="radio" name="q9" value="(65 + 63) / 64"> (65 + 63) / 64</label><label><input type="radio" name="q9" value="65 / 64"> 65 / 64</label><label><input type="radio" name="q9" value="65 % 64"> 65 % 64</label><p class="fb"></p></fieldset>
+<button class="btn" id="check">Check answers</button> <p id="score" aria-live="polite"></p><a class="btn" id="toA" href="#task-1-1" data-unlock="6" hidden>Continue to assignment</a></section>
+<section id="task-1-1" hidden><h1>Lesson 1.1 assignment</h1><ul class="bar"><li>Articles</li><li>Quiz</li><li class="on">Assignment</li><li>Overview</li></ul><div class="row"><p id="task"></p></div>
+<button class="btn" id="reroll">Re-roll assignment</button> <a class="btn" href="#over-1-1" data-unlock="7">I’ve done it</a></section>
+<section id="over-1-1" hidden><h1>Lesson 1.1 overview</h1><ul class="bar"><li>Articles</li><li>Quiz</li><li>Assignment</li><li class="on">Overview</li></ul><h2>From source code to a running program</h2>
+<p>Minecraft Java Edition and Fabric mods are written in Java. You type source code into <code>.java</code> files. The compiler, <code>javac</code>, turns it into bytecode in <code>.class</code> files, and the Java Virtual Machine runs that bytecode. The JDK provides these tools and the standard library, and this course uses version 17 for Minecraft 1.20.1. IntelliJ IDEA wraps everything in one editor.</p>
+<p>Mistakes come in three kinds. A compile error stops the build, so nothing runs. A runtime error happens while the program is running and appears as an exception. A logic error produces no message at all: the program simply does the wrong thing. Testing with predictions is how you catch the third kind. When there are several compile messages, read the first one first, and remember that the reported line may be just after the real mistake.</p>
+<p>A program starts at <code>public static void main(String[] args)</code> inside a class. A public class lives in a file of the same name. Braces group blocks, semicolons end statements, and capitals matter. Class names start with a capital, variables and methods with a lowercase letter, and constants are written in capitals with underscores. <code>println</code> prints and moves to a new line, while <code>print</code> stays on the same one. Comments use <code>//</code> or <code>/* */</code> and are best used to explain why. Packages organise classes into folders, and <code>import</code> lines bring in classes from other packages.</p>
+<h2>Storing values</h2>
+<p>A variable is a named place for a value, and its type is fixed at declaration. Declaring states the type and name, assigning stores a value, and doing both together is initialising. A local variable must receive a value before it is read. The single <code>=</code> stores the result of the right side into the left side, which is why <code>count = count + 10</code> is sensible.</p>
+<p>The primitive types are <code>byte</code>, <code>short</code>, <code>int</code>, <code>long</code>, <code>float</code>, <code>double</code>, <code>char</code> and <code>boolean</code>. Use <code>int</code> for ordinary counts, <code>long</code> for very large ones with an <code>L</code> suffix, <code>float</code> with an <code>f</code> suffix for block settings, <code>double</code> for precise positions, and <code>boolean</code> for yes or no states. <code>String</code> is a class that holds text. A literal is a value written directly in code, and its form decides its type. Underscores can make long numbers readable, and <code>0x</code> starts a hexadecimal number such as a colour.</p>
+<p>A primitive variable holds the value itself, so copying it copies the number. A variable of a class type holds a reference to an object. Strings never change once created, so methods such as <code>toUpperCase()</code> return a new string that you must store. A reference may be <code>null</code>, and calling a method on it throws a <code>NullPointerException</code>.</p>
+<p><code>final</code> prevents reassignment, and <code>static final</code> makes a class-wide constant. A variable exists only inside its braces, which is its scope. Java widens numbers automatically when this is safe, but narrowing needs a cast. Casting a decimal to <code>int</code> cuts off the fraction, while <code>Math.round</code> rounds. Use <code>Integer.parseInt</code> to read a number from text and <code>String.valueOf</code> for the reverse. Whole numbers wrap around when they overflow, and many decimals cannot be stored exactly, so do not compare them with exact equality. <code>var</code> infers a local type, though this course writes types out. <code>Math.min</code>, <code>Math.max</code> and <code>Math.abs</code> are handy helpers, and combining the first two keeps a value within a range.</p>
+<h2>Calculating and comparing</h2>
+<p>An expression is code that produces a value. The arithmetic operators are <code>+ - * / %</code>. Multiplication, division and remainder come before addition and subtraction, and parentheses come first of all. Dividing two whole numbers throws away the fraction, so cast one side or use a decimal when you need it. Whole-number division by zero throws an exception, while decimal division by zero does not. The remainder operator is useful for leftovers, for even and odd, and for timing: 20 game ticks normally make one second.</p>
+<p>Shorthand forms such as <code>+=</code> update a variable in place. <code>++</code> and <code>--</code> change it by one, and their position matters only when you use the result of the expression. The <code>+</code> operator also joins text, working from left to right, so parentheses decide whether numbers are added or glued together.</p>
+<p>Comparisons give a <code>boolean</code>. Use <code>==</code> for primitives, but use <code>equals</code> to compare the text of strings, because <code>==</code> asks whether both sides are the same object. Combine conditions with <code>&amp;&amp;</code>, <code>||</code> and <code>!</code>. The first two short-circuit, stopping as soon as the answer is known, which lets a null check protect the test that follows it. The overall order is arithmetic, then comparison, then logic, then assignment.</p>
+<h2>Making decisions</h2>
+<p><code>if</code> runs a block when its condition is true, and <code>else if</code> and <code>else</code> supply alternatives. Only the first matching branch runs, so place specific conditions first. Keep the braces even for one line, and never put a semicolon straight after the condition. Test a boolean by name without comparing it to <code>true</code>. The conditional operator <code>? :</code> picks between two values in one line.</p>
+<p><code>switch</code> suits one value with several fixed options. The arrow form in Java 17 does not fall through, and it can produce a value, in which case it must cover every possibility, usually with <code>default</code>. The older colon form needs <code>break</code>. Deep nesting is hard to read, so combine conditions, name them with boolean variables, or leave early with <code>return</code>. Remember that the opposite of “fuel and input” is “no fuel or no input”.</p>
+<h2>Repeating work</h2>
+<p>A loop states work once and repeats it, and each pass is an iteration. <code>while</code> checks before each pass and may run zero times. <code>for</code> puts the start, condition and step on one line and suits counting. <code>do</code> with <code>while</code> checks afterwards, so it runs at least once. Every loop must move toward ending, or it becomes infinite, which would freeze a game.</p>
+<p>An array holds a fixed number of values of one type. Indexes start at 0, so the last one is the length minus one. New arrays start with zeros, <code>false</code> or <code>null</code>. Arrays use <code>length</code>, while strings use <code>length()</code>. Going outside the range throws an exception. The enhanced for loop visits each value when you do not need the position, and assigning to its variable does not change the array. To accumulate a total, declare it before the loop.</p>
+<p><code>break</code> leaves a loop, and <code>continue</code> skips to the next pass. A result of <code>-1</code> commonly means “not found”. Nested loops cover grids and volumes, and their cost multiplies, so consider how often they run. Off-by-one mistakes are common: start at 0 and continue while the counter is less than the length. To debug, trace values in a table, print them, or pause at a breakpoint.</p>
+<h2>Organising with methods</h2>
+<p>A method is a named block of code. Its declaration describes it, and a call runs it, after which the program returns to the next line. Parameters are the variables in the declaration, and arguments are the values you pass, matched by position. <code>static</code> lets <code>main</code> call a method without an object. A return type says what comes back, <code>void</code> means nothing, and every path of a non-void method must return or throw. Returning gives the program a value to use, while printing only shows it. Guard clauses handle unusual cases first and then get out.</p>
+<p>Java passes copies of arguments. A method cannot reassign the caller’s variable, but it can change the contents of an array or object that the copied reference points to. Local variables vanish when the call ends, while fields belong to the class and last longer. Overloading gives several methods one name with different parameter lists. Waiting calls form the call stack, and a stack trace lists them when something fails: find the first line naming your own file. Recursion without a stopping point causes a <code>StackOverflowError</code>. Good methods do one job, have clear names, take few parameters and can be documented with <code>/**</code> comments.</p>
+<h2>How it fits together</h2>
+<p>A template machine shows all five ideas at once. Variables hold its fuel and progress. Operators update and compare them. An <code>if</code> decides whether it may run. A loop checks its slots. Methods give each job a name. When you read unfamiliar code, ask five questions: what is stored, how is it changed, what is decided, what is repeated, and which method does the work? Next comes Lesson 1.2, where classes and objects bundle data and methods together.</p><a class="btn" href="#lesson-1-2a" data-unlock="8">Confirm and start Lesson 1.2</a></section>
+<section id="lesson-1-2a" hidden><h1>Lesson 1.2, article A: classes and objects</h1>
+<ul class="bar"><li class="on">Articles</li><li>Quiz locked</li><li>Assignment locked</li><li>Overview locked</li></ul>
+<h2>Why objects exist</h2>
+<p>In Lesson 1.1 you kept information in separate variables and wrote methods that worked on them. That is fine for one thing. Now imagine a chest holding twenty-seven stacks, each with a name, an amount and a durability. Separate variables or parallel arrays would quickly fall out of step. You need a way to keep the data that belongs together in one bundle, along with the methods that act on it. That is what <strong>object-oriented programming</strong> provides, and Minecraft is built on it from top to bottom. Blocks, items, entities, screens and the world itself are all objects.</p>
+<h2>Class versus object</h2>
+<p>A <code>class</code> is a description: it says what data something has and what it can do. An <strong>object</strong>, also called an <strong>instance</strong>, is one concrete thing built from that description. A class is like the plan for a chest, while each chest you place is an object. Every chest follows the same plan, but each holds its own contents. You write a class once and create as many objects from it as you need.</p>
+<h2>Fields and methods</h2>
+<p>Variables declared in a class, outside any method, are <strong>fields</strong>. They describe the state of one object. Methods declared without <code>static</code> are <strong>instance methods</strong>. They run on a particular object and can read and change its fields. Here is a small class with two fields, a constructor and one method.</p>
+<pre data-java>class TemplateItem {
+    String name;
+    int maxStack;
+
+    TemplateItem(String name, int maxStack) {
+        this.name = name;
+        this.maxStack = maxStack;
+    }
+
+    String describe() {
+        return name + " stacks to " + maxStack;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        TemplateItem first = new TemplateItem("Template Item", 64);
+        TemplateItem second = new TemplateItem("Template Tool", 1);
+        System.out.println(first.describe());
+        System.out.println(second.describe());
+    }
+}</pre>
+<p>The output is <code>Template Item stacks to 64</code> followed by <code>Template Tool stacks to 1</code>. The same method produced two different sentences, because each call used the fields of a different object. Both classes are in one file here so that you can paste and run it. Only <code>Main</code> is <code>public</code>. In a real project, each important class usually gets its own file named after it.</p>
+<h2>Creating objects with new</h2>
+<p>Read <code>TemplateItem first = new TemplateItem("Template Item", 64);</code> in three parts. <code>TemplateItem first</code> declares a variable whose type is your class. <code>new TemplateItem(...)</code> builds a fresh object in memory. The <code>=</code> stores a reference to that object in the variable. The dot then reaches inside: <code>first.name</code> reads a field, and <code>first.describe()</code> calls a method.</p>
+<h2>Constructors</h2>
+<p>A <strong>constructor</strong> is the special block that runs when <code>new</code> is used. It has the same name as the class and no return type, not even <code>void</code>. Its job is to put the new object into a sensible starting state. If you write no constructor, Java supplies an empty one that takes no parameters. As soon as you write one with parameters, that free version disappears, and every caller must provide the values.</p>
+<p>A class may have several constructors with different parameter lists. One can call another with <code>this(...)</code> as its first statement, which keeps the setup in one place. A shorter constructor might supply a default stack size of 64 and pass it on to the longer one.</p>
+<h2>The this keyword</h2>
+<p><code>this</code> means “the object we are working on”. In the constructor, the parameter <code>name</code> has the same name as the field, so the parameter hides the field. Writing <code>this.name = name;</code> says: store the parameter in this object’s field. If you write <code>name = name;</code> by mistake, the parameter is assigned to itself and the field stays <code>null</code>. It compiles, which makes it a sneaky bug.</p>
+<h2>References and identity</h2>
+<p>A variable of a class type does not contain the object. It contains a reference to it. Assigning one variable to another copies the reference, so both names lead to the very same object.</p>
+<pre data-java>class TemplateItem {
+    String name;
+    int maxStack;
+
+    TemplateItem(String name, int maxStack) {
+        this.name = name;
+        this.maxStack = maxStack;
+    }
+
+    String describe() {
+        return name + " stacks to " + maxStack;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        TemplateItem a = new TemplateItem("Template Item", 64);
+        TemplateItem b = a;
+        b.maxStack = 16;
+        System.out.println(a.maxStack);
+        TemplateItem c = new TemplateItem("Template Item", 16);
+        System.out.println(a == b);
+        System.out.println(a == c);
+    }
+}</pre>
+<p>This prints <code>16</code>, <code>true</code> and <code>false</code>. Changing through <code>b</code> was visible through <code>a</code>. The object in <code>c</code> has the same contents but is a separate object, so <code>==</code> reports <code>false</code>. When nothing refers to an object any more, Java reclaims its memory automatically. This is called <strong>garbage collection</strong>. A variable holding <code>null</code> refers to no object, and using the dot on it throws a <code>NullPointerException</code>.</p>
+<h2>Encapsulation</h2>
+<p>If any code can change any field, an object can easily end up in an impossible state, such as a negative amount. <strong>Encapsulation</strong> means protecting the data and offering controlled ways to use it. Mark fields <code>private</code> so that only the class itself can touch them, then provide <code>public</code> methods. A method that reads a value is called a <strong>getter</strong>, and one that changes it is a <strong>setter</strong>. You do not need both for every field. Often a method that describes an action is better than a plain setter.</p>
+<pre data-java>class Tank {
+    private int amount;
+    private final int capacity;
+
+    Tank(int capacity) {
+        this.capacity = capacity;
+    }
+
+    void add(int value) {
+        if (value > 0) {
+            amount = Math.min(capacity, amount + value);
+        }
+    }
+
+    int getAmount() {
+        return amount;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Tank tank = new Tank(100);
+        tank.add(70);
+        tank.add(70);
+        tank.add(-500);
+        System.out.println(tank.getAmount());
+    }
+}</pre>
+<p>The result is <code>100</code>. The tank cannot overflow and ignores negative additions, no matter what the caller does. The rule lives in one place. The field <code>capacity</code> is <code>final</code>, so it is set once in the constructor and never again. A <code>final</code> reference cannot be pointed at a different object, although the object it points to may still change.</p>
+<h2>Access levels</h2>
+<p><code>private</code> limits use to the same class. <code>public</code> allows use from anywhere. <code>protected</code> allows the same package and subclasses, which matters in the next article. With no word at all, access is limited to the same package. A sound habit is to start with <code>private</code> and widen only when something truly needs it.</p>
+<h2>Static versus instance</h2>
+<p>A <code>static</code> member belongs to the class itself, and there is only one copy of it. An instance member belongs to each object. A counter of how many tanks have ever been made would be <code>static</code>, while the amount inside each tank is an instance field. You reach static members through the class name, as in <code>Math.max</code>. A static method has no <code>this</code>, so it cannot use instance fields without being handed an object. In Fabric mods you will often see <code>public static final</code> fields holding the one shared object for each block or item type.</p>
+<h2>Records</h2>
+<p>Some classes only carry data. Java 17 offers a <code>record</code> for this. The line <code>record Position(int x, int y, int z) {}</code> creates a class with private final fields, a constructor, reading methods such as <code>position.x()</code>, a sensible text form, and an <code>equals</code> that compares contents. Records cannot have their fields reassigned. You will meet them later when describing data sent between parts of a mod.</p>
+<h2>Printing and comparing objects</h2>
+<p>Printing an ordinary object shows the class name and an unhelpful code. Add a method <code>public String toString()</code> to choose the text. Likewise, <code>equals</code> behaves like <code>==</code> until a class defines what equal contents mean. When a class defines <code>equals</code>, it should also define <code>hashCode</code> to match, so that collections can find it. Records do both for you.</p>
+<h2>Objects inside objects</h2>
+<p>A field can hold another object. A machine might have a <code>Tank</code> field for its fuel, created in the machine’s constructor. The machine then asks the tank to add or report fuel instead of repeating the tank’s rules. Each class stays small and has one responsibility. Methods can also accept and return objects, so <code>boolean accepts(TemplateItem item)</code> can inspect the item it receives. Because a reference is passed, a change made to that item inside the method is seen by the caller. When you design a class, first write down what it must remember, which becomes its fields, and then what others may ask it to do, which becomes its public methods.</p>
+<p>Before moving on, check that you can point at a line of code and say whether it declares a class, creates an object, reads a field or calls a method.</p>
+<h2>Try it</h2>
+<p>Write a <code>TemplateMachine</code> class with private fuel and progress fields, a constructor, a <code>tick</code> method that uses one fuel to add one progress, and a getter for each value. Create two machines and tick only one. Predict every printed value first, then confirm that the machines do not share state.</p>
+<a class="btn" href="#lesson-1-2b" data-unlock="9">Next article: inheritance and interfaces</a></section>
+<section id="lesson-1-2b" hidden><h1>Lesson 1.2, article B: inheritance and interfaces</h1>
+<h2>Building on what exists</h2>
+<p>Many things in a game are almost alike. A glowing block behaves like an ordinary block, except that it gives off light. Copying the whole class and changing one line would leave two copies to maintain. <strong>Inheritance</strong> lets a new class start with everything an existing class has and then add or change what differs. This is the single most important idea for Fabric modding: to make a block with special behaviour, you usually write a class that extends Minecraft’s block class and replace a few of its methods.</p>
+<h2>extends, superclass and subclass</h2>
+<p>The keyword <code>extends</code> creates the relationship. The existing class is the <strong>superclass</strong> or parent, and the new one is the <strong>subclass</strong> or child. A Java class can extend only one class. The child receives the parent’s fields and methods, although <code>private</code> ones can only be used through the parent’s own methods. Constructors are not inherited, so the child declares its own.</p>
+<pre data-java>class TemplateBlock {
+    protected final String name;
+
+    TemplateBlock(String name) {
+        this.name = name;
+    }
+
+    int light() {
+        return 0;
+    }
+
+    String info() {
+        return name + " light " + light();
+    }
+}
+
+class GlowingBlock extends TemplateBlock {
+    GlowingBlock(String name) {
+        super(name);
+    }
+
+    @Override
+    int light() {
+        return 15;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        TemplateBlock plain = new TemplateBlock("Plain");
+        TemplateBlock glow = new GlowingBlock("Glow");
+        System.out.println(plain.info());
+        System.out.println(glow.info());
+    }
+}</pre>
+<p>The program prints <code>Plain light 0</code> and then <code>Glow light 15</code>. Study the second line carefully. <code>GlowingBlock</code> never wrote an <code>info</code> method, yet the inherited one reported 15, because it called the child’s version of <code>light()</code>.</p>
+<h2>super</h2>
+<p><code>super(name)</code> calls the parent’s constructor, so the parent can set up its own part of the object. It must be the first statement. If you write no such call, Java inserts <code>super()</code> with no arguments, which fails to compile when the parent has no such constructor. Inside a method, <code>super.info()</code> runs the parent’s version. This is how you add to existing behaviour instead of replacing it entirely. In modding, forgetting the <code>super</code> call in an overridden method can silently remove behaviour that the game relied on.</p>
+<h2>Overriding</h2>
+<p><strong>Overriding</strong> means giving a new body to a method inherited from a parent, with the same name and parameters. Put <code>@Override</code> above it. That line is an <strong>annotation</strong>: the compiler then checks that a matching parent method really exists. Without it, a spelling mistake or a wrong parameter type creates a new, unrelated method that the game never calls. This is a very common modding bug, so always use the annotation. Do not confuse overriding with overloading, which is several methods sharing a name with different parameters.</p>
+<p>A method marked <code>final</code> cannot be overridden, and a class marked <code>final</code> cannot be extended. A <code>static</code> method is not overridden either, because it belongs to a class rather than an object.</p>
+<h2>Polymorphism</h2>
+<p>Notice that the variable <code>glow</code> has the type <code>TemplateBlock</code> but holds a <code>GlowingBlock</code>. This is allowed because a glowing block is a template block. At run time Java chooses the method according to the real object, not the variable’s type. This is <strong>polymorphism</strong>. It is why Minecraft can keep every block in one system and simply ask each one what to do. The game was written long before your class existed, yet it runs your code.</p>
+<p>The variable’s type still limits what you may call. If the child adds a brand new method, a parent-typed variable cannot see it. You can test and convert in one step with <code>if (glow instanceof GlowingBlock shining)</code>, after which <code>shining</code> has the child type inside the block. Casting without testing may throw a <code>ClassCastException</code>.</p>
+<h2>Object, the root of everything</h2>
+<p>A class with no <code>extends</code> still inherits from <code>Object</code>. That is where <code>toString</code>, <code>equals</code> and <code>hashCode</code> come from, and why you can override them.</p>
+<h2>Abstract classes</h2>
+<p>Sometimes a parent is only a shared starting point and should never be created by itself. Declare it <code>abstract</code>. It may contain abstract methods, which have no body and must be written by any concrete child. It may also contain fields, constructors and ordinary methods.</p>
+<pre data-java>abstract class Machine {
+    abstract int speed();
+
+    int timeFor(int work) {
+        return (work + speed() - 1) / speed();
+    }
+}
+
+class SlowMachine extends Machine {
+    @Override
+    int speed() {
+        return 2;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Machine machine = new SlowMachine();
+        System.out.println(machine.timeFor(9));
+    }
+}</pre>
+<p>This prints <code>5</code>. The parent owns the calculation and leaves one detail, the speed, to each child.</p>
+<h2>Interfaces</h2>
+<p>An <code>interface</code> describes abilities: a list of methods that a class promises to provide. A class uses <code>implements</code> and may implement several interfaces, even though it can extend only one class. Interface methods are public, so the implementing methods must be declared <code>public</code> too. An interface may also supply a <code>default</code> method with a body, which classes receive automatically and may override.</p>
+<pre data-java>interface Chargeable {
+    int charge();
+
+    default boolean isEmpty() {
+        return charge() == 0;
+    }
+}
+
+interface Named {
+    String name();
+}
+
+class Battery implements Chargeable, Named {
+    @Override
+    public int charge() {
+        return 40;
+    }
+
+    @Override
+    public String name() {
+        return "Template Battery";
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Battery battery = new Battery();
+        Chargeable power = battery;
+        System.out.println(battery.name());
+        System.out.println(power.isEmpty());
+    }
+}</pre>
+<p>The output is <code>Template Battery</code> and <code>false</code>. The variable <code>power</code> only offers the charging abilities, which is useful when a method should accept anything chargeable, whatever else it may be. Interfaces cannot hold per-object fields. Fabric and Minecraft use them widely to mark what something can do, such as providing an inventory or a screen.</p>
+<h2>Choosing between them</h2>
+<p>Use a subclass when the new thing truly <strong>is a</strong> kind of the old one and shares its state. Use an interface when unrelated things <strong>can do</strong> the same job. Use a field when one thing <strong>has a</strong> part: a machine has a tank, it is not a tank. This last choice is called <strong>composition</strong>, and it is often simpler than a deep family tree. Keep inheritance shallow, so that you can still tell where each behaviour comes from.</p>
+<h2>Reading inherited code</h2>
+<p>In IntelliJ, hold <strong>Ctrl</strong> and click a class or method name to jump to its declaration. <strong>Ctrl+O</strong> lists the methods you can override, and <strong>Ctrl+H</strong> shows the family tree of a class. These three tools will be your main way of discovering what Minecraft lets you change.</p>
+<h2>A worked design</h2>
+<p>Suppose a mod needs three template blocks: a plain one, one that glows and one that can be charged. Start with what all of them share, which is a name and a way to describe themselves. That belongs in the parent. Glowing changes an answer every block already gives, its light level, so a subclass that overrides <code>light()</code> fits well. Charging is different, because items and machines might be chargeable too. An interface such as <code>Chargeable</code> lets all of them share one promise without sharing a parent. A charging station could then accept any <code>Chargeable</code> and never needs to know which class it received.</p>
+<p>Now imagine a block that should both glow and charge. It can extend the glowing class and also implement the interface. Had charging been a second parent class, Java would not allow it. Planning with this question, is it a kind of thing or an ability, saves large rewrites later.</p>
+<h2>Common mistakes</h2>
+<p>Watch for these. Declaring a field in the child with the same name as one in the parent hides it, giving two separate values, so change the inherited field instead. Calling an overridable method from a parent constructor can run child code before the child’s fields are ready. Making every field <code>public</code> removes the protection you built in the first article. Finally, extending a class only to reuse one method ties the two together forever; holding it as a field is usually cleaner.</p>
+<p>When you meet an unfamiliar class, read its first line before anything else. The names after <code>extends</code> and <code>implements</code> tell you what it inherits and what it promises. Then look for each <code>@Override</code>, because those methods show how it differs from its parent. Finally, open the parent to see when those methods are called. Working upward like this turns a confusing file into a short list of deliberate changes, which is how experienced modders learn from existing code. Write the answers down in your own words, and test any guess with a small program before relying on it.</p>
+<h2>Try it</h2>
+<p>Create a parent <code>TemplateTool</code> with a durability and a <code>use</code> method. Make a child that loses two durability per use and another that calls <code>super.use()</code> before printing a message. Add a <code>Repairable</code> interface to only one of them. Store all tools in one array of the parent type, loop through it, and predict which behaviour each element shows.</p>
+<a class="btn" href="#lesson-1-2c" data-unlock="10">Next article: generics and lambdas</a>
+<a class="btn" href="#lesson-1-2a">Previous article</a></section>
+<section id="lesson-1-2c" hidden><h1>Lesson 1.2, article C: generics, collections and lambdas</h1>
+<h2>Beyond arrays</h2>
+<p>An array has a fixed length. That is awkward when you do not know how many things there will be: the players near a machine, the blocks a mod adds, the recipes it knows. Java’s standard library offers <strong>collections</strong>, which are objects that hold other objects and grow as needed. To use them safely you need <strong>generics</strong>, and to work with them neatly you need <strong>lambdas</strong>. All three appear constantly in Minecraft and Fabric code.</p>
+<h2>Generics: a type as a parameter</h2>
+<p>Suppose you write a box that stores one value. Without generics you would write a separate box for text, another for numbers and another for items. Or you would store <code>Object</code> and cast every time you took something out, and a wrong cast would only fail while the program ran. A <strong>generic class</strong> leaves the type as a blank, written in angle brackets, that each user fills in.</p>
+<pre data-java>class Box<T> {
+    private final T value;
+
+    Box(T value) {
+        this.value = value;
+    }
+
+    T get() {
+        return value;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Box<String> words = new Box<>("template");
+        Box<Integer> numbers = new Box<>(64);
+        System.out.println(words.get().length());
+        System.out.println(numbers.get() + 1);
+    }
+}</pre>
+<p>This prints <code>8</code> and <code>65</code>. <code>T</code> is a <strong>type parameter</strong>, a placeholder name. In <code>Box&lt;String&gt;</code> every <code>T</code> means <code>String</code>, so <code>get()</code> returns text and no cast is needed. The empty <code>&lt;&gt;</code> on the right, called the diamond, lets Java infer the type. Putting a number into a <code>Box&lt;String&gt;</code> is a compile error, which is exactly the protection you want.</p>
+<h2>Primitives and wrapper classes</h2>
+<p>A type parameter can only stand for a reference type. You cannot write <code>Box&lt;int&gt;</code>. Each primitive has a <strong>wrapper class</strong>: <code>Integer</code> for <code>int</code>, <code>Boolean</code> for <code>boolean</code>, <code>Float</code> for <code>float</code>, <code>Double</code> for <code>double</code>, and so on. Java converts between them automatically, which is called <strong>boxing</strong> and unboxing. A wrapper can be <code>null</code>, and unboxing <code>null</code> throws a <code>NullPointerException</code>. Compare wrapper objects with <code>equals</code>, not <code>==</code>.</p>
+<h2>Generic methods and limits</h2>
+<p>A single method may also declare a type parameter, written before the return type. You can restrict what types are accepted with <code>extends</code>. In <code>&lt;T extends Number&gt;</code> only numeric types fit, so the method may call the methods that every <code>Number</code> has. In a generic limit, the word <code>extends</code> is used for interfaces too.</p>
+<pre data-java>import java.util.*;
+
+class Tools {
+    static <T> T first(List<T> list) {
+        return list.get(0);
+    }
+
+    static <T extends Number> double total(List<T> list) {
+        double result = 0;
+        for (T number : list) {
+            result += number.doubleValue();
+        }
+        return result;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        System.out.println(Tools.first(List.of("a", "b")));
+        System.out.println(Tools.total(List.of(1, 2, 3)));
+    }
+}</pre>
+<p>The output is <code>a</code> and <code>6.0</code>. You will also see a question mark, as in <code>List&lt;?&gt;</code> or <code>List&lt;? extends Number&gt;</code>. This is a <strong>wildcard</strong>: a list of some type you do not need to name. In Minecraft code, types such as block entity types and registries carry type parameters, so learning to read the angle brackets pays off early.</p>
+<h2>Lists</h2>
+<p>A <code>List</code> is an ordered collection that allows duplicates. <code>List</code> is an interface, and <code>ArrayList</code> is the usual class that implements it. Declare the variable with the interface type so the implementation can change later. The <code>import</code> line at the top brings these classes from <code>java.util</code>.</p>
+<pre data-java>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        List<String> parts = new ArrayList<>();
+        parts.add("block");
+        parts.add("item");
+        parts.add("block");
+        parts.set(1, "fluid");
+        System.out.println(parts);
+        System.out.println(parts.size() + " " + parts.get(0));
+        System.out.println(parts.contains("item"));
+    }
+}</pre>
+<p>This prints <code>[block, fluid, block]</code>, then <code>3 block</code>, then <code>false</code>. Indexes start at 0, as with arrays, but the size is read with <code>size()</code>. <code>remove</code> deletes by position or by value. With a list of <code>Integer</code>, <code>remove(1)</code> means position 1, so be careful. A list created by <code>List.of</code> cannot be changed, and trying throws an <code>UnsupportedOperationException</code>.</p>
+<h2>Sets and maps</h2>
+<p>A <code>Set</code> holds no duplicates, which suits questions such as “have I already visited this position?”. <code>HashSet</code> is the common choice, and it promises no particular order. A <code>Map</code> connects each <strong>key</strong> to a <strong>value</strong>, like a dictionary. Keys are unique, so putting the same key again replaces its value.</p>
+<pre data-java>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Map<String, Integer> stock = new LinkedHashMap<>();
+        stock.put("block", 10);
+        stock.put("item", 3);
+        stock.put("block", 12);
+        stock.merge("item", 5, Integer::sum);
+        System.out.println(stock.get("block"));
+        System.out.println(stock.getOrDefault("fluid", 0));
+        for (Map.Entry<String, Integer> entry : stock.entrySet()) {
+            System.out.println(entry.getKey() + "=" + entry.getValue());
+        }
+    }
+}</pre>
+<p>The output is <code>12</code>, <code>0</code>, <code>block=12</code> and <code>item=8</code>. A <code>LinkedHashMap</code> remembers the order keys were added, while a <code>HashMap</code> does not. <code>get</code> returns <code>null</code> for a missing key, so <code>getOrDefault</code> is often safer. Sets and hash maps rely on <code>equals</code> and <code>hashCode</code>, which is why the two must agree. Avoid changing a key after you have stored it.</p>
+<h2>Changing a list while looping</h2>
+<p>Adding or removing elements inside an enhanced for loop usually throws a <code>ConcurrentModificationException</code>. Use <code>removeIf</code>, or build a new list. This error appears in mods too, for example when something is removed from a group while the group is being processed.</p>
+<h2>Lambdas</h2>
+<p>A <strong>lambda</strong> is a short, unnamed function that you can pass around like a value. It lets you hand a method not just data but a piece of behaviour. The form is parameters, an arrow <code>-&gt;</code>, then a body. With one expression, its value is returned automatically. With braces, you write statements and an explicit <code>return</code>.</p>
+<p>A lambda always fills in a <strong>functional interface</strong>, which is an interface with exactly one abstract method. The library includes <code>Runnable</code> for no input and no output, <code>Consumer</code> for taking a value, <code>Supplier</code> for providing one, <code>Function</code> for turning one into another, and <code>Predicate</code> for testing with a <code>boolean</code> answer.</p>
+<pre data-java>import java.util.function.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Runnable hello = () -> System.out.println("hello");
+        Predicate<Integer> full = n -> n >= 64;
+        Function<String, Integer> size = text -> text.length();
+        Supplier<String> name = () -> "Template";
+        Consumer<String> shout = text -> System.out.println(text + "!");
+        hello.run();
+        System.out.println(full.test(70));
+        System.out.println(size.apply("block"));
+        shout.accept(name.get());
+    }
+}</pre>
+<p>This prints <code>hello</code>, <code>true</code>, <code>5</code> and <code>Template!</code>. Writing a lambda does not run it. It runs only when someone calls its method, such as <code>run</code> or <code>test</code>. This delayed running is central to Fabric: you register a lambda for an event, and the game calls it later, every time that event happens.</p>
+<h2>Method references</h2>
+<p>When a lambda only calls an existing method, <code>::</code> gives a shorter form. <code>text -&gt; text.length()</code> becomes <code>String::length</code>, and <code>x -&gt; System.out.println(x)</code> becomes <code>System.out::println</code>. A constructor reference such as <code>ArrayList::new</code> stands for creating an object. Minecraft code passes constructors around this way when the game needs to build things on demand.</p>
+<h2>Captured variables</h2>
+<p>A lambda may use local variables from the surrounding method, but only if they are <code>final</code> or never reassigned, known as <strong>effectively final</strong>. If you need a running total, use a field, an object you can change, or an ordinary loop.</p>
+<h2>Lambdas with collections and streams</h2>
+<p>Collections accept lambdas directly: <code>forEach</code> does something with each element, <code>removeIf</code> deletes matches and <code>sort</code> orders them with a comparison. A <strong>stream</strong> chains steps such as <code>filter</code> and <code>map</code>, then ends with a result. A stream does not change the original collection.</p>
+<pre data-java>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        List<Integer> counts = new ArrayList<>(List.of(5, 64, 12, 40));
+        counts.removeIf(n -> n < 10);
+        counts.sort(Integer::compare);
+        System.out.println(counts);
+        List<String> labels = counts.stream()
+                .filter(n -> n > 20)
+                .map(n -> "x" + n)
+                .toList();
+        System.out.println(labels);
+        labels.forEach(System.out::println);
+    }
+}</pre>
+<p>The output is <code>[12, 40, 64]</code>, then <code>[x40, x64]</code>, then those two labels on separate lines. Streams are pleasant for clear, one-off work. In code that runs every game tick, a plain loop is often easier to read and creates fewer temporary objects.</p>
+<h2>Optional values</h2>
+<p>Some methods return an <code>Optional</code>, a small container that either holds a value or is empty. It makes “there might be nothing” visible in the type. Use <code>isPresent</code>, <code>ifPresent</code> with a lambda, or <code>orElse</code> to supply a fallback. Some parts of Minecraft return one when a lookup may fail.</p>
+<h2>Choosing a collection</h2>
+<p>Ask what you need to do with the data. Use a <code>List</code> when order and position matter, a <code>Set</code> when each thing should appear once, and a <code>Map</code> when you look something up by a name or another key. An array is still a good choice when the size never changes, such as a fixed number of machine slots. Picking the right one early makes the rest of the code shorter and easier to read.</p>
+<h2>Try it</h2>
+<p>Build a <code>Map</code> from template item names to amounts. Write a generic method that returns the last element of any list. Remove every empty entry with <code>removeIf</code> on the map’s <code>values()</code>, then print the remaining names with a method reference. Predict the output first, and try adding to a <code>List.of</code> result to read the error.</p>
+<p><strong>You have finished the articles.</strong> Reply “confirm” in the course chat to unlock the quiz.</p>
+<a class="btn" href="#lesson-1-2b">Previous article</a></section>
 </main>
 <script>
-const order=["lesson-1-1","lesson-1-1b","lesson-1-1c","lesson-1-1d","lesson-1-1e"];let got=0;try{got=+localStorage.getItem("art")||(localStorage.getItem("a1")?1:0)}catch(e){}
+const order=["lesson-1-1","lesson-1-1b","lesson-1-1c","lesson-1-1d","lesson-1-1e","quiz-1-1","task-1-1","over-1-1","lesson-1-2a","lesson-1-2b","lesson-1-2c"];let got=0;try{got=+localStorage.getItem("art")||(localStorage.getItem("a1")?1:0)}catch(e){}
 document.querySelectorAll("[data-unlock]").forEach(a=>a.addEventListener("click",()=>{got=Math.max(got,+a.dataset.unlock);try{localStorage.setItem("art",got)}catch(e){}}));
-document.querySelectorAll("pre").forEach(p=>{p.innerHTML=p.innerHTML.replace(/("(?:[^"\\\n]|\\.)*")|\b(public|class|static|void|final|int|long|float|double|boolean|char|String|var|new|if|else|for|while|switch|case|default|return|true|false|null)\b/g,(m,str)=>'<span class="'+(str?"s":"k")+'">'+m+"</span>")});
+document.querySelectorAll("pre").forEach(p=>{p.innerHTML=p.innerHTML.replace(/("(?:[^"\\\n]|\\.)*")|\b(extends|implements|interface|abstract|private|protected|this|super|record|public|class|static|void|final|int|long|float|double|boolean|char|String|var|new|if|else|for|while|switch|case|default|return|true|false|null)\b/g,(m,str)=>'<span class="'+(str?"s":"k")+'">'+m+"</span>")});
 function show(){const h=location.hash.slice(1),all=[...document.querySelectorAll("section")];let id=all.some(s=>s.id===h)?h:"home";const n=order.indexOf(id);if(n>got){location.hash=order[got];return}all.forEach(s=>s.hidden=s.id!==id);scrollTo(0,0)}
 addEventListener("hashchange",show);show();
+</script><script>
+const H=t=>{let v=7;for(const c of t)v=(v*31+c.charCodeAt(0))%1000003;return v};
+document.getElementById("check").onclick=()=>{let n=0;const qs=[...document.querySelectorAll(".q")];qs.forEach((q,i)=>{const c=q.querySelector("input:checked"),ok=c&&H(i+c.value)==q.dataset.a;if(ok)n++;q.querySelector(".fb").textContent=ok?"Correct":c?"Not right. Hint: "+q.dataset.h:"Not answered yet."});document.getElementById("score").textContent=n+" of "+qs.length+" correct";document.getElementById("toA").hidden=n<qs.length};
+const T=["Write a program that keeps an array of template item counts, uses a method to total them, and prints how many full stacks of 64 and how many leftover items there are.","Write a template furnace simulation: start with some fuel and input, loop until one runs out, use a method to describe each step, and print how many items were made.","Write a program that stores five template block hardness values, uses one method to find the hardest and another to count those above 2.0, and uses a switch to label one block."];
+let t=0;try{t=+localStorage.getItem("task")%3||0}catch(e){}
+const draw=()=>document.getElementById("task").textContent=T[t];draw();
+document.getElementById("reroll").onclick=()=>{t=(t+1)%3;try{localStorage.setItem("task",t)}catch(e){}draw()};
 </script></body></html>
