@@ -1,0 +1,498 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Modding Course Dashboard</title>
+<meta name="claude:search" content="A course dashboard with a Fabric Minecraft modding course on 1.20.1 and template pages for other courses. Muted slate-blue gradients. Fabric lessons unlock one stage at a time.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--main:#798b9c;--ink:#222b34;--soft:#4d5a67;--card:#f1f3f5;--line:#b4bfc9;--code:#e0e5ea;--bg:linear-gradient(160deg,#dde2e7,#c5ced7 55%,#cbc8d1);--btn:linear-gradient(180deg,#617385,#4b5a69);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#dfe4e9;--soft:#aab6c1;--card:#262e37;--line:#465360;--code:#1a2027;--bg:linear-gradient(160deg,#1c232b,#28333e 55%,#2c2a35);color-scheme:dark}}
+:root[data-theme=dark]{--ink:#dfe4e9;--soft:#aab6c1;--card:#262e37;--line:#465360;--code:#1a2027;--bg:linear-gradient(160deg,#1c232b,#28333e 55%,#2c2a35);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);min-height:100%;background:var(--bg)}
+body{margin:0;color:var(--ink);font:18px/1.6 "Source Sans 3",sans-serif}
+main,nav{max-width:46rem;margin:auto;padding:1rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.2}h2{margin-top:2.2rem}h3{margin:0}
+a{color:inherit}p{margin:.6rem 0}
+.btn{display:inline-block;background:var(--btn);color:#f2f4f6;text-decoration:none;font-weight:600;padding:.6rem 1.3rem;border-radius:10px;border:1px solid #3d4a57;box-shadow:inset 0 1px 0 #ffffff30,0 4px 0 #3a4652,0 8px 14px #1c232b30;white-space:nowrap;margin-bottom:6px}
+.btn:hover{filter:brightness(1.07)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #3a4652}
+.btn:focus-visible{outline:3px solid var(--main);outline-offset:3px}
+.hero{--tint:#798b9c;background:linear-gradient(135deg,#566778,var(--tint));color:#fff;padding:1.6rem;border-radius:22px 22px 6px 6px;box-shadow:0 10px 24px #1c232b30;text-shadow:0 1px 2px #1c232b80}
+.hero h1{margin:0;font-size:2rem}
+.list{list-style:none;padding:0}
+.row{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:8px solid var(--tint,#798b9c);border-radius:6px 14px 14px 6px;padding:1rem;margin:.8rem 0}
+.row div{flex:1 1 15rem}.row p{margin:.2rem 0;color:var(--soft)}
+pre{background:var(--code);padding:1rem;overflow-x:auto;border-left:4px solid var(--main);border-radius:6px}
+code,pre{font-family:"JetBrains Mono",monospace;font-size:.85em}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:1rem 0;padding:0;list-style:none}
+.bar li{border:2px solid var(--line);border-radius:8px;padding:.4rem;text-align:center;font-size:.8rem}
+.bar .on{border-color:var(--main);background:var(--card);font-weight:600}
+:not(pre)>code{background:#798b9c33;border:1px solid #798b9c80;border-radius:5px;padding:0 .3em;font-weight:700;color:#2f4a63}
+.k{color:#2f4a63;font-weight:700}.s{color:#4d6b4f}
+@media(prefers-color-scheme:dark){:not(pre)>code,.k{color:#b5cce2}.s{color:#a9c4a6}}
+</style></head><body>
+<nav><a class="btn" href="#home">Dashboard</a></nav>
+<main>
+<section id="home"><header class="hero"><h1>Course dashboard</h1><p>Pick a course. Each one has its own page.</p></header><ul class="list"><li class="row" style="--tint:#798b9c"><div><h3>Fabric modding</h3><p>Mods for Minecraft 1.20.1. Lesson 1.1 is open.</p></div><a class="btn" href="#fabric">Open course</a></li><li class="row" style="--tint:#96867c"><div><h3>NeoForge modding</h3><p>Template for a future course.</p></div><a class="btn" href="#neoforge">View template</a></li><li class="row" style="--tint:#7c8796"><div><h3>Forge modding</h3><p>Template for a future course.</p></div><a class="btn" href="#forge">View template</a></li><li class="row" style="--tint:#7b9188"><div><h3>Paper plugins</h3><p>Template for a future course on server plugins.</p></div><a class="btn" href="#paper">View template</a></li><li class="row" style="--tint:#8d8298"><div><h3>Data packs</h3><p>Template for a future course with no Java.</p></div><a class="btn" href="#datapacks">View template</a></li></ul></section>
+<section id="fabric" hidden><header class="hero" style="--tint:#798b9c"><h1>Fabric modding</h1><p>Send quiz answers and code in the course chat to unlock the next stage.</p></header><ul class="list"><li class="row" style="--tint:#798b9c"><div><h3>Module 1: Basics</h3><p>Lesson 1.1: Java essentials</p></div><a class="btn" href="#lesson-1-1">Start lesson</a></li><li class="row" style="--tint:#98a3ad"><div><h3>Module 2</h3><p>Finish the previous module first.</p></div><span>Locked</span></li><li class="row" style="--tint:#98a3ad"><div><h3>Module 3</h3><p>Finish the previous module first.</p></div><span>Locked</span></li><li class="row" style="--tint:#98a3ad"><div><h3>Module 4</h3><p>Finish the previous module first.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
+<section id="neoforge" hidden><header class="hero" style="--tint:#96867c"><h1>NeoForge modding</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#96867c"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#96867c"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#96867c"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
+<section id="forge" hidden><header class="hero" style="--tint:#7c8796"><h1>Forge modding</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#7c8796"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7c8796"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7c8796"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
+<section id="paper" hidden><header class="hero" style="--tint:#7b9188"><h1>Paper plugins</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#7b9188"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7b9188"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#7b9188"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
+<section id="datapacks" hidden><header class="hero" style="--tint:#8d8298"><h1>Data packs</h1><p>Template page. No lessons yet.</p></header><ul class="list"><li class="row" style="--tint:#8d8298"><div><h3>Module 1</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#8d8298"><div><h3>Module 2</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li><li class="row" style="--tint:#8d8298"><div><h3>Module 3</h3><p>Placeholder for a module title and summary.</p></div><span>Locked</span></li></ul><a class="btn" href="#home">Back to dashboard</a></section>
+<section id="lesson-1-1" hidden>
+<h1>Lesson 1.1, article A: your first Java program</h1>
+<p>Now starting Module 1: Basics.</p>
+<ul class="bar"><li class="on">Articles</li><li>Quiz locked</li><li>Assignment locked</li><li>Overview locked</li></ul>
+<h2>Why Java comes first</h2>
+<p>Minecraft Java Edition is written in Java, and a Fabric mod is more Java that runs alongside the game. When you later make a template block, you will write Java that describes it and Java that tells the game it exists. If the language feels unfamiliar, every modding step feels like copying spells. If you understand it, you can read an example, see what each line does, and change it on purpose. That is the goal of this lesson.</p>
+<p>You do not need to know all of Java to mod. You need a solid grip on a small core: how a program is laid out, how to store values, how to make decisions, how to repeat work, and how to group code into reusable pieces. Classes and objects follow in Lesson 1.2.</p>
+<h2>What happens when code runs</h2>
+<p>A computer cannot run the text you type directly. Your text is called source code and lives in files ending in <code>.java</code>. A compiler, named <code>javac</code>, reads those files and translates them into bytecode, stored in files ending in <code>.class</code>. A second program, the Java Virtual Machine or JVM, reads the bytecode and performs the instructions.</p>
+<p>This two-step design has two effects you will notice. First, the compiler checks your code before anything runs. A misspelled name, a missing semicolon or text stored where a number belongs is reported immediately, and the program will not start until you fix it. These are compile errors. Second, some problems only appear while the program is running, such as dividing a whole number by zero. These are runtime errors, and in Java they are reported as exceptions.</p>
+<p>There is a third kind that no tool reports: logic errors. The program compiles and runs but does the wrong thing, for example giving a player 46 items when you meant 64. You find these by testing and by reading your own code carefully.</p>
+<h2>The tools</h2>
+<p>The JDK, or Java Development Kit, contains the compiler, the JVM and the standard library. Minecraft 1.20.1 modding uses Java 17, so we practise with that version from the start. An IDE, or integrated development environment, is the editor that wraps these tools. IntelliJ IDEA highlights mistakes as you type, completes names and runs your program with one button.</p>
+<h2>Create the practice project</h2>
+<p>Open IntelliJ IDEA and choose <strong>New Project</strong>. Pick <strong>Java</strong> in the list on the left. Give the project a name such as <code>JavaPractice</code>. For the build system choose <strong>IntelliJ</strong>, which is the simplest option. In the JDK drop-down select a version 17 JDK. If none is listed, use the download option in the same drop-down and pick version 17. You may tick the sample code box, or create the file yourself: right-click the <code>src</code> folder, choose New, then Java Class, and name it <code>Main</code>.</p>
+<p>Type the program below by hand instead of pasting it. Typing teaches you where the punctuation goes, and your first mistakes are valuable practice at reading error messages.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        System.out.println("Hello, modder!");
+    }
+}</pre>
+<p>Click the green arrow beside <code>main</code> and choose Run. A panel opens at the bottom and shows your text.</p>
+<h2>Reading the program line by line</h2>
+<p><code>public class Main</code> declares a class called Main. For now, think of a class as a named container for code. All Java code you write in this course lives inside a class or a similar structure. The word <code>public</code> means other code is allowed to see it. A public class must be saved in a file with exactly the same name, so this one belongs in <code>Main.java</code>.</p>
+<p><code>public static void main(String[] args)</code> declares a method, which is a named block of instructions. This particular shape is the entry point: the JVM looks for it and starts there. <code>public</code> lets the JVM reach it. <code>static</code> means it belongs to the class itself, so no object has to be built first. <code>void</code> means it gives nothing back when it finishes. <code>String[] args</code> is a list of text values that could be passed in when the program starts. We will not use it yet, but it must be written.</p>
+<p><code>System.out.println("Hello, modder!");</code> is a statement, a single instruction. Read it from left to right: inside <code>System</code> there is an output stream named <code>out</code>, and that stream has a method named <code>println</code>, short for print line. The value in the parentheses is what gets printed. The quotation marks show that it is text. The semicolon ends the statement.</p>
+<h2>Braces, semicolons and capital letters</h2>
+<p>Braces <code>{ }</code> mark where a block begins and ends. Every opening brace needs a closing one. The class block contains the method block, and the method block contains the statements. Blocks inside blocks are indented by four spaces. Java ignores indentation, but people do not: a well-indented file shows its structure at a glance. In IntelliJ, <strong>Ctrl+Alt+L</strong> reformats the file for you.</p>
+<p>Statements end with a semicolon. Lines that open a block, such as the class or method line, do not. Java is case-sensitive, so <code>System</code>, <code>system</code> and <code>SYSTEM</code> are three different names. By convention, class names start with a capital and join words like <code>TemplateBlock</code>. Method and variable names start lowercase, like <code>stackSize</code>. Constants use capitals with underscores, like <code>MAX_STACK</code>.</p>
+<h2>Printing more than one line</h2>
+<p>Statements run from top to bottom, in the order written. <code>println</code> moves to a new line after printing, while <code>print</code> stays on the same line. Inside quotation marks, a backslash starts an escape sequence: <code>\n</code> is a new line, <code>\t</code> is a tab and <code>\"</code> is a quotation mark that does not end the text.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        System.out.print("Template ");
+        System.out.println("Block");
+        System.out.println("Name:\t\"Template Item\"");
+    }
+}</pre>
+<h2>Comments</h2>
+<p>A comment is a note for humans that the compiler skips. <code>//</code> comments out the rest of a line. <code>/*</code> and <code>*/</code> surround a longer comment. Good comments explain why something is done, since the code already shows what is done. You can also comment out a line temporarily to test how the program behaves without it.</p>
+<h2>Reading errors</h2>
+<p>Remove the semicolon after the print statement and run again. IntelliJ underlines the spot in red, and the build output names the file, the line number and a message saying a semicolon was expected. Always read the first error first, because one mistake often causes several later messages. The reported line is where the compiler noticed the problem, which is sometimes just after where you made it.</p>
+<p>Common beginner errors are worth recognising. “Cannot find symbol” means a name is misspelled, has the wrong capitals or was never declared. “Reached end of file while parsing” usually means a closing brace is missing. “Unclosed string literal” means a quotation mark is missing. “Incompatible types” means a value of one kind was put where another kind belongs.</p>
+<h2>How to study an example</h2>
+<p>Treat every example in this course as an experiment, not as text to read past. First, read it from top to bottom and say in plain words what you expect it to print. Second, type it and run it. Third, compare the result with your prediction. When the two differ, you have found something you did not yet understand, and that is the most useful moment in the whole lesson. Fourth, change one thing, predict again and run again. Changing only one thing at a time tells you exactly which edit caused which effect.</p>
+<h2>Packages and imports, briefly</h2>
+<p>Real projects contain many classes, so Java sorts them into <code>package</code>s, which are folders with matching names. A file in a package starts with a line such as <code>package com.example.templatemod;</code>. To use a class from a different package you write an <code>import</code> line near the top of the file. Classes such as <code>String</code>, <code>System</code> and <code>Math</code> live in <code>java.lang</code>, which is imported for you automatically. That is why the programs here need no <code>import</code> lines. When you begin modding you will see many of them, one for each Minecraft or Fabric class you use. IntelliJ usually offers to add them when you press <strong>Alt+Enter</strong> on an unknown name. Read the package it suggests before accepting, because different libraries sometimes have classes with identical names. Lesson 1.3 returns to packages when you build the mod project.</p>
+<h2>Useful editor habits</h2>
+<p>IntelliJ saves your files automatically, so there is no save step to forget. <strong>Ctrl+Z</strong> undoes a change. <strong>Shift+F10</strong> runs the last program again, which is quicker than reaching for the arrow. Typing <code>sout</code> and pressing <strong>Tab</strong> expands to a print statement, and typing <code>main</code> and pressing <strong>Tab</strong> writes the entry method. Use these shortcuts only after you can write both by hand, so you know what they produce. Red underlines are errors that stop the build. Yellow highlights are warnings: the program still runs, but something is worth a second look.</p>
+<h2>Try it</h2>
+<p>Print three lines describing an imaginary template item. Then break the program on purpose in three different ways, read each message, and repair it. When you are comfortable, continue.</p>
+<a class="btn" href="#lesson-1-1b" data-unlock="1">Next article: variables and types</a>
+</section>
+<section id="lesson-1-1b" hidden>
+<h1>Lesson 1.1, article B: variables and types</h1>
+<h2>What a variable is</h2>
+<p>A program is more useful when it can remember things. A variable is a named storage place for a value. A mod keeps track of many such values: how hard a block is to break, how many items fit in a stack, whether a machine is switched on, what a message should say. Instead of repeating the raw value everywhere, you give it a name and use the name.</p>
+<p>Java is statically typed. Every variable has a type, fixed when it is declared, and it can only hold values that fit that type. This lets the compiler catch mistakes before the game ever starts.</p>
+<h2>Declaring, assigning and using</h2>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int count;
+        count = 5;
+        int maxStack = 64;
+        count = count + 10;
+        System.out.println(count);
+        System.out.println(maxStack - count);
+    }
+}</pre>
+<p><code>int count;</code> is a declaration: it states the type and the name. <code>count = 5;</code> is an assignment: it puts a value in. The single equals sign does not state that two things are equal. It means “work out the right side, then store the result in the left side”. That is why <code>count = count + 10</code> makes sense: Java reads the old value, adds ten and stores the new value. The program prints 15 and then 49.</p>
+<p>Declaring and assigning in one line, as with <code>maxStack</code>, is called initialising. A variable declared inside a method must be given a value before it is read, or the compiler refuses to build the program.</p>
+<h2>The primitive types</h2>
+<p>Java has eight primitive types, which hold simple values directly.</p>
+<p><code>int</code> holds whole numbers from -2,147,483,648 to 2,147,483,647. It is the normal choice for counts, durability and coordinates of blocks.</p>
+<p><code>long</code> holds far larger whole numbers. Write an <code>L</code> after the literal, as in <code>24000L</code>. Minecraft uses long values for world time.</p>
+<p><code>float</code> and <code>double</code> hold numbers with a fractional part. A double is more precise, around fifteen significant digits, while a float has around seven. A decimal literal is a double unless you end it with <code>f</code>. Minecraft’s block settings use floats for hardness and resistance, so you will write values such as <code>1.5f</code> often. Entity positions use doubles.</p>
+<p><code>boolean</code> holds only <code>true</code> or <code>false</code>. Name booleans as questions or states, such as <code>isLit</code> or <code>hasPower</code>.</p>
+<p><code>char</code> holds one UTF-16 code unit, usually a single character, written in single quotes like <code>'A'</code>. <code>byte</code> and <code>short</code> are small whole-number types that save space in large collections or data files. You will rarely declare them yourself at first.</p>
+<h2>Text with String</h2>
+<p><code>String</code> is not a primitive. It is a class from the standard library, which is why it starts with a capital letter. Text goes in double quotes. The <code>+</code> operator joins strings, and when one side is a string, the other side is turned into text.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        String name = "Template Block";
+        int amount = 3;
+        System.out.println(name + " x" + amount);
+        System.out.println("Total: " + 2 + 3);
+        System.out.println("Total: " + (2 + 3));
+        System.out.println(name.length());
+    }
+}</pre>
+<p>The output is <code>Template Block x3</code>, then <code>Total: 23</code>, then <code>Total: 5</code>, then <code>14</code>. Java joins from left to right, so without parentheses the 2 is attached to the text before the 3 is considered. The method <code>length()</code> counts the characters, including the space.</p>
+<h2>Constants with final</h2>
+<p>Add <code>final</code> to a variable that must never be reassigned. Attempting to change it is a compile error. Constants make intent obvious and prevent accidents. When a constant belongs to the whole class, it is declared outside the methods with <code>static final</code> and named in capitals.</p>
+<pre data-java>public class Main {
+    static final int MAX_STACK = 64;
+
+    public static void main(String[] args) {
+        final float hardness = 1.5f;
+        System.out.println(MAX_STACK);
+        System.out.println(hardness);
+    }
+}</pre>
+<h2>Scope</h2>
+<p>A variable exists only inside the braces where it was declared, from the line of its declaration onward. This region is its scope. A variable created inside a method cannot be seen from another method. Keeping scope small makes code easier to follow, because fewer places can affect a value. You also cannot declare two local variables with the same name in overlapping scopes.</p>
+<h2>Converting between types</h2>
+<p>Java converts automatically when nothing important can be lost in size, for instance from <code>int</code> to <code>double</code>. Going the other way needs a cast, written as the target type in parentheses. A cast to <code>int</code> cuts off the fraction and does not round. To round, use <code>Math.round</code>.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int whole = 7;
+        double wide = whole;
+        double damage = 3.9;
+        int cut = (int) damage;
+        long rounded = Math.round(damage);
+        System.out.println(wide + " " + cut + " " + rounded);
+    }
+}</pre>
+<p>This prints <code>7.0 3 4</code>. Text and numbers are not converted by casting. Use <code>Integer.parseInt("12")</code> to read a number out of text, and <code>String.valueOf(12)</code> to turn a number into text.</p>
+<h2>Surprises worth knowing</h2>
+<p>Whole-number types have limits. Adding 1 to the largest int does not raise an error: the value wraps around to the most negative one. This is called overflow. Use <code>long</code> when totals could become huge.</p>
+<p>Decimals are stored in binary, so some cannot be exact. <code>0.1 + 0.2</code> prints <code>0.30000000000000004</code>. Avoid testing decimals for exact equality; check whether they are close enough instead.</p>
+<h2>Letting Java infer the type</h2>
+<p>For local variables you may write <code>var</code>, and Java works out the type from the starting value. <code>var count = 5;</code> is still an int forever. In this course we write types out, so you can always see what you are handling.</p>
+<h2>Choosing good names</h2>
+<p>Code is read far more often than it is written. Prefer <code>fuelTicks</code> to <code>f</code>, and <code>isOpen</code> to <code>flag</code>. Names may contain letters, digits, underscores and dollar signs, cannot begin with a digit, and cannot be reserved words such as <code>class</code> or <code>int</code>.</p>
+<h2>Literals: values written directly</h2>
+<p>A literal is a value typed straight into the code, such as <code>64</code>, <code>1.5f</code>, <code>true</code>, <code>'A'</code> or <code>"Template Block"</code>. The way you write a literal decides its type. You may place underscores inside long numbers to make them readable: <code>1_000_000</code> is the same value as <code>1000000</code>. Colours are often written in hexadecimal, which starts with <code>0x</code>. For example, <code>0x798B9C</code> is a muted slate blue, and you will meet numbers like this when colouring text or items.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int big = 1_000_000;
+        int colour = 0x798B9C;
+        System.out.println(big);
+        System.out.println(colour);
+    }
+}</pre>
+<p>This prints <code>1000000</code> and <code>7965596</code>. The hexadecimal form and the decimal form are the same <code>int</code>; only the way you wrote it differs.</p>
+<h2>Primitives and references</h2>
+<p>A primitive variable holds the value itself. When you write <code>int b = a;</code>, the number is copied, and changing <code>b</code> later leaves <code>a</code> alone. A variable of a class type, such as <code>String</code>, holds a reference, which you can picture as directions to where the object lives. Copying it copies the directions, not the object. Strings cannot be changed after they are created, so this rarely surprises you with text: an operation that seems to change a string actually builds a new one.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int a = 5;
+        int b = a;
+        b = 9;
+        String name = "template";
+        name.toUpperCase();
+        System.out.println(a + " " + b + " " + name);
+        name = name.toUpperCase();
+        System.out.println(name);
+    }
+}</pre>
+<p>The first line printed is <code>5 9 template</code>, because the result of the first <code>toUpperCase()</code> call was thrown away. After the result is stored, the program prints <code>TEMPLATE</code>.</p>
+<h2>The meaning of null</h2>
+<p>A reference variable may hold <code>null</code>, which means it points to no object at all. Primitives can never be <code>null</code>. Calling a method on <code>null</code>, for example asking a missing string for its <code>length()</code>, stops the program with a <code>NullPointerException</code>. This is one of the most frequent crashes in mods, often because something was used before it was set up. When a crash report names that exception, look at the reported line and ask which variable on it could have been empty.</p>
+<h2>Values from the Math class</h2>
+<p>The standard library includes helpers for numbers. <code>Math.max(a, b)</code> gives the larger value, <code>Math.min(a, b)</code> gives the smaller, and <code>Math.abs(x)</code> removes a minus sign. Combining the first two keeps a value inside a range: <code>Math.max(0, Math.min(count, 64))</code> can never be below 0 or above 64. You will use this pattern for energy bars, progress arrows and stack sizes.</p>
+<h2>Try it</h2>
+<p>Describe a template item with variables: a name, a stack limit, a durability, a weight as a float and whether it glows. Print each with a label. Then try to assign text to the number, change a final value, and read a variable before assigning it. Predict each error before you run.</p>
+<a class="btn" href="#lesson-1-1c" data-unlock="2">Next article: operators and decisions</a> <a class="btn" href="#lesson-1-1">Previous article</a>
+</section>
+<section id="lesson-1-1c" hidden>
+<h1>Lesson 1.1, article C: operators and decisions</h1>
+<h2>Expressions</h2>
+<p>An expression is any piece of code that produces a value. <code>5</code> is an expression, so is <code>count + 1</code>, and so is <code>count > 10</code>, which produces a <code>boolean</code>. Operators are the symbols that combine values. This article covers the operators you will use daily and then shows how a program uses their results to choose what to do. Decisions are the heart of a mod: should this block give off light, is the tool strong enough, has the machine finished, is the player holding the template item?</p>
+<h2>Arithmetic</h2>
+<p>The five arithmetic operators are <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code> and <code>%</code>. Multiplication, division and remainder happen before addition and subtraction, just as in school mathematics. Operators of equal rank work from left to right. Parentheses come first, and adding them for clarity costs nothing.</p>
+<p>The type of the values changes the result of <code>/</code>. When both sides are whole numbers, the fraction is discarded. When at least one side is a <code>float</code> or <code>double</code>, the fraction is kept. Dividing a whole number by zero throws an <code>ArithmeticException</code>, while dividing a decimal by zero gives <code>Infinity</code> or <code>NaN</code>, meaning not a number.</p>
+<p>The <code>%</code> operator gives what is left over after division. It is useful for splitting items into stacks, for finding whether a number is even, and for doing something every so many game ticks. Minecraft normally runs 20 ticks each second, so <code>ticks % 20 == 0</code> is true once per second. With a negative number on the left, the remainder is negative too: <code>-7 % 3</code> is <code>-1</code>.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int items = 150;
+        System.out.println(items / 64);
+        System.out.println(items % 64);
+        System.out.println(items / 64.0);
+        System.out.println(2 + 3 * 4);
+        System.out.println((2 + 3) * 4);
+    }
+}</pre>
+<p>The output is <code>2</code>, <code>22</code>, <code>2.34375</code>, <code>14</code> and <code>20</code>: two full stacks, twenty-two items over, then the exact quotient, then the effect of parentheses.</p>
+<h2>Shorthand assignment</h2>
+<p>Changing a variable based on its own value is so common that Java has compact forms. <code>count += 5</code> means <code>count = count + 5</code>, and there are matching forms <code>-=</code>, <code>*=</code>, <code>/=</code> and <code>%=</code>. The operators <code>++</code> and <code>--</code> add or subtract one. Placed after the name, as in <code>count++</code>, the expression gives the old value and then changes the variable. Placed before, as in <code>++count</code>, it changes first and gives the new value. On a line by itself the two behave the same, and that is the clearest way to use them.</p>
+<h2>Comparing values</h2>
+<p>Comparisons produce <code>true</code> or <code>false</code>. Use <code>==</code> for equal, <code>!=</code> for not equal, and <code>&lt;</code>, <code>></code>, <code>&lt;=</code> and <code>>=</code> for ordering. Remember that <code>=</code> stores a value while <code>==</code> asks a question.</p>
+<p>For text, use <code>equals</code>. With reference types, <code>==</code> asks whether both sides are the very same object, not whether they contain the same characters. Two strings can read identically and still be different objects, especially when one was built while the program ran. <code>a.equals(b)</code> compares the characters. <code>equalsIgnoreCase</code> also ignores capitals.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        String typed = new String("template");
+        System.out.println(typed == "template");
+        System.out.println(typed.equals("template"));
+    }
+}</pre>
+<p>This prints <code>false</code> and then <code>true</code>. The <code>new</code> keyword, covered in the next lesson, forces a separate object here so the difference is visible.</p>
+<h2>Combining conditions</h2>
+<p><code>&amp;&amp;</code> means and: the whole is true only when both sides are. <code>||</code> means or: true when at least one side is. <code>!</code> means not and flips a value. Java evaluates <code>&amp;&amp;</code> and <code>||</code> from the left and stops as soon as the answer is certain. This is called short-circuiting, and it lets you guard a risky test with a safe one. In <code>name != null &amp;&amp; name.length() > 0</code>, the length is never requested when the name is missing. Reversing the two halves would risk a <code>NullPointerException</code>.</p>
+<p>When you mix <code>&amp;&amp;</code> and <code>||</code>, <code>&amp;&amp;</code> binds more tightly. Write parentheses so no reader has to remember that.</p>
+<h2>The if statement</h2>
+<p>An <code>if</code> statement runs a block only when its condition is true. An <code>else</code> block runs otherwise. Chains of <code>else if</code> test several conditions in order, and only the first true branch runs. Order therefore matters: put the most specific condition first.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int durability = 12;
+        boolean repaired = false;
+        if (durability == 0) {
+            System.out.println("Broken");
+        } else if (durability &lt; 20 &amp;&amp; !repaired) {
+            System.out.println("Worn");
+        } else {
+            System.out.println("Fine");
+        }
+    }
+}</pre>
+<p>This prints <code>Worn</code>. If the test for low durability came first without the other check, a broken item could never be reported as broken. Always use braces, even around one line. Without them only the first following statement belongs to the <code>if</code>, which causes quiet bugs when a second line is added later. Also avoid a semicolon straight after the condition, because it ends the statement and leaves the block to run every time. A boolean needs no comparison: write <code>if (repaired)</code> and <code>if (!repaired)</code>.</p>
+<h2>The conditional operator</h2>
+<p>When you only need to pick between two values, <code>condition ? first : second</code> is compact. For example, <code>String label = count == 1 ? "item" : "items";</code> chooses the right word. Keep it for short choices, and use <code>if</code> when the logic grows or when you need to run several statements.</p>
+<h2>The switch statement and expression</h2>
+<p>When one value is compared against several fixed options, <code>switch</code> reads better than a long chain. Java 17 supports the arrow form, where each <code>case</code> runs only its own code and nothing falls through into the next. A switch can also produce a value. The <code>default</code> case handles everything not listed, and a switch used as a value must cover every possibility.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        String tier = "iron";
+        int level = switch (tier) {
+            case "wood", "gold" -> 0;
+            case "stone" -> 1;
+            case "iron" -> 2;
+            default -> -1;
+        };
+        System.out.println(level);
+    }
+}</pre>
+<p>This prints <code>2</code>. In older code you may see <code>case</code> followed by a colon and a <code>break</code> line. In that style, forgetting <code>break</code> makes execution continue into the next case.</p>
+<h2>Nesting and early exits</h2>
+<p>An <code>if</code> may sit inside another, but deep nesting is hard to follow. Often you can combine conditions with <code>&amp;&amp;</code>, or handle the failing case first and leave the method with <code>return</code>. Methods are the subject of a later article, where this style becomes very natural.</p>
+<h2>Try it</h2>
+<p>Model a template machine with an <code>int</code> fuel value and a <code>boolean</code> saying whether it has input. Print whether it is running, waiting for input or out of fuel. Then turn the fuel into minutes and seconds with <code>/</code> and <code>%</code>. Test the edges: zero, one and a very large number. Predict each line before you run it.</p>
+<h2>Operator order at a glance</h2>
+<p>When an expression mixes operators, Java follows a fixed order. Parentheses are handled first. Next come the one-value operators, such as <code>!</code>, a leading minus, <code>++</code> and casts. Then <code>*</code>, <code>/</code> and <code>%</code>, followed by <code>+</code> and <code>-</code>. After those come the ordering comparisons, then <code>==</code> and <code>!=</code>, then <code>&amp;&amp;</code>, then <code>||</code>, then the conditional operator, and finally assignment. You do not need to memorise the whole list. Remember that arithmetic happens before comparison, comparison happens before logic, and assignment happens last. So <code>boolean ready = fuel + 1 > 5 &amp;&amp; hasInput;</code> adds first, compares second, combines third and stores the answer at the end.</p>
+<h2>Mixing types in arithmetic</h2>
+<p>When the two sides of an operator have different number types, Java widens the smaller one before calculating. An <code>int</code> plus a <code>double</code> gives a <code>double</code>. An <code>int</code> times a <code>float</code> gives a <code>float</code>. The widening happens one operation at a time, which creates a classic mistake. In <code>double half = 1 / 2;</code> both sides of the division are whole numbers, so the result is 0, and only then is it widened to <code>0.0</code>. Writing <code>1 / 2.0</code> gives <code>0.5</code>. To calculate a progress fraction from two <code>int</code> values, cast one of them first, as in <code>(float) progress / maxProgress</code>. You will use exactly this shape when you draw a progress arrow in a machine screen.</p>
+<h2>Reading a condition aloud</h2>
+<p>A good test for any condition is to read it as a sentence. <code>fuel > 0 &amp;&amp; hasInput</code> reads as “there is fuel and there is input”. If your sentence needs several pauses to make sense, store parts of it in well-named <code>boolean</code> variables, such as <code>canStart</code> or <code>isNearlyBroken</code>, and test those names instead. The program behaves the same, and the next reader understands it at once. Flipping a combined condition also needs care: the opposite of “fuel and input” is “no fuel or no input”, written <code>!hasFuel || !hasInput</code>.</p>
+<a class="btn" href="#lesson-1-1d" data-unlock="3">Next article: loops and arrays</a> <a class="btn" href="#lesson-1-1b">Previous article</a>
+</section>
+<section id="lesson-1-1d" hidden><h1>Lesson 1.1, article D: loops and arrays</h1>
+<h2>Why repetition matters</h2>
+<p>Computers are good at doing the same job many times without getting tired or skipping a step. A mod constantly repeats work: checking every slot of a chest, visiting every block in an area, or registering a list of items. Writing the same statement again and again would be long and fragile, and it would be impossible when you do not know in advance how many repetitions you need. A loop states the work once and then says how long to keep doing it. Each single pass through the loop is called an <strong>iteration</strong>.</p>
+<h2>The while loop</h2>
+<p>A <code>while</code> loop checks a condition, runs its block if the condition is <code>true</code>, and then returns to check again. When the condition is <code>false</code>, the program carries on after the closing brace. If it is false at the very start, the block never runs.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int fuel = 3;
+        while (fuel > 0) {
+            System.out.println("Burning, fuel " + fuel);
+            fuel--;
+        }
+        System.out.println("Empty");
+    }
+}</pre>
+<p>This prints the message with 3, 2 and 1, followed by <code>Empty</code>. Three parts make the loop work: <code>fuel</code> has a starting value, the condition tests it, and <code>fuel--</code> moves it toward the point where the condition fails. If you forget that last part, the condition stays <code>true</code> forever. This is an <strong>infinite loop</strong>. In a small practice program you stop it with the red square button. Inside Minecraft it would freeze the game, because the game cannot continue its tick until your code returns.</p>
+<h2>The for loop</h2>
+<p>When you are counting, the <code>for</code> loop gathers the three parts onto one line: the start, the condition and the step, separated by semicolons. The start runs once. The condition is checked before each iteration. The step runs after each iteration.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        for (int i = 0; i < 5; i++) {
+            System.out.println("Template block " + i);
+        }
+    }
+}</pre>
+<p>This prints numbers 0 to 4, five lines in all. Programmers usually count from zero, and you will soon see why. The variable <code>i</code> exists only inside the loop. The name <code>i</code>, short for index, is a common convention for a simple counter, but a clearer name such as <code>slot</code> or <code>layer</code> is better when it has a real meaning. The step need not be one. <code>i += 2</code> visits every other number, and <code>i--</code> counts downward when the condition is changed to match.</p>
+<h2>The do-while loop</h2>
+<p>A <code>do</code> and <code>while</code> pair checks the condition after the block, so the block always runs at least once. Note the semicolon after the condition. It is less common than the other forms, but useful when an action must be attempted before you can judge the result.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int attempts = 0;
+        do {
+            attempts++;
+        } while (attempts < 0);
+        System.out.println(attempts);
+    }
+}</pre>
+<p>The output is <code>1</code>, even though the condition was never true.</p>
+<h2>Arrays: many values, one name</h2>
+<p>Loops become powerful when there is a collection to walk through. An <strong>array</strong> holds a fixed number of values of one type. The type is written with square brackets, as in <code>int[]</code> or <code>String[]</code>. You can list the values directly, or create an empty array of a chosen length with <code>new</code>.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        String[] parts = {"block", "item", "fluid"};
+        int[] counts = new int[3];
+        counts[0] = 64;
+        System.out.println(parts[0]);
+        System.out.println(parts.length);
+        System.out.println(counts[0] + counts[1]);
+    }
+}</pre>
+<p>This prints <code>block</code>, <code>3</code> and <code>64</code>. The number in brackets is the <strong>index</strong>, and the first element has index 0. An array of length 3 therefore has indexes 0, 1 and 2. A new <code>int</code> array starts filled with zeros, a <code>boolean</code> array with <code>false</code>, and an array of objects with <code>null</code>. The length is read with <code>length</code>, with no parentheses, unlike the <code>length()</code> method of a <code>String</code>. Once created, an array cannot grow or shrink. Asking for an index outside the range stops the program with an <code>ArrayIndexOutOfBoundsException</code>.</p>
+<h2>Walking through an array</h2>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        int[] stacks = {64, 12, 30};
+        int total = 0;
+        for (int i = 0; i < stacks.length; i++) {
+            total += stacks[i];
+        }
+        System.out.println(total);
+        for (int amount : stacks) {
+            System.out.println(amount);
+        }
+    }
+}</pre>
+<p>The first loop prints a total of <code>106</code>. Notice that <code>total</code> is declared before the loop. A variable declared inside the braces would be created afresh on every iteration and would vanish afterwards, so it could not collect a result. The pattern of starting with zero and adding as you go is called <strong>accumulating</strong>.</p>
+<p>The second loop is the <strong>enhanced for loop</strong>, often called for-each. Read the colon as the word “in”: for each amount in stacks. It is shorter and cannot go out of range, so prefer it when you only need the values. Use the indexed form when you need the position, when you want to skip around, or when you want to replace elements. Assigning to <code>amount</code> changes only the local copy, not the array.</p>
+<h2>Off-by-one errors</h2>
+<p>The most frequent loop mistake is running one time too many or too few. Writing <code>i &lt;= stacks.length</code> tries to read one element past the end. Starting at 1 silently skips the first element. The safe shape to remember is: start at 0, continue while the counter is <strong>less than</strong> the length, and add one. When in doubt, test with an array of length 1, and also with an empty one.</p>
+<h2>Searching, break and continue</h2>
+<p>The <code>break</code> statement leaves the loop immediately. The <code>continue</code> statement skips the rest of the current iteration and moves to the next one. Together with an <code>if</code>, they express searches clearly.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        String[] slots = {"", "stone", "template_item", "dirt"};
+        int found = -1;
+        for (int i = 0; i < slots.length; i++) {
+            if (slots[i].isEmpty()) {
+                continue;
+            }
+            if (slots[i].equals("template_item")) {
+                found = i;
+                break;
+            }
+        }
+        System.out.println(found);
+    }
+}</pre>
+<p>This prints <code>2</code>. The value <code>-1</code> is a common signal for “not found”, because no real index is negative. In a <code>for</code> loop, <code>continue</code> still performs the step. In a <code>while</code> loop it jumps straight to the condition, so make sure the counter has already changed, or the loop may never end.</p>
+<h2>Nested loops</h2>
+<p>A loop inside a loop covers a grid. For every single pass of the outer loop, the inner loop runs completely. This is how you would visit a square floor of blocks, and a third level would fill a cube.</p>
+<pre data-java>public class Main {
+    public static void main(String[] args) {
+        for (int z = 0; z < 3; z++) {
+            for (int x = 0; x < 4; x++) {
+                System.out.print("#");
+            }
+            System.out.println();
+        }
+    }
+}</pre>
+<p>The output is three rows of four symbols. The work multiplies quickly: a cube 32 blocks on each side contains 32,768 positions. Scanning that every tick would noticeably slow a game, so think about how often a loop runs as well as what it does.</p>
+<h2>Tracing a loop by hand</h2>
+<p>When a loop misbehaves, draw a table with a column for each variable and a row for each iteration. Fill it in exactly as the computer would, without assuming what you meant. You can also add a print statement inside the loop, or click the margin beside a line in IntelliJ to set a <strong>breakpoint</strong>, choose Debug, and step through one line at a time while watching the values change.</p>
+<h2>Try it</h2>
+<p>Create an array of five template durability values. Print the smallest, the largest and the average, keeping the fraction. Count how many are below 10. Then draw a hollow square of symbols with nested loops. Predict the output before each run.</p>
+<a class="btn" href="#lesson-1-1e" data-unlock="4">Next article: methods</a> <a class="btn" href="#lesson-1-1c">Previous article</a></section>
+<section id="lesson-1-1e" hidden><h1>Lesson 1.1, article E: methods</h1>
+<h2>Naming a piece of work</h2>
+<p>A <strong>method</strong> is a named block of code that you can run whenever you like. You have already written one, <code>main</code>, and used others such as <code>println</code> and <code>Math.max</code>. Methods let you write logic once and reuse it, hide detail behind a clear name, and test small parts on their own. Modding with Fabric is largely a matter of writing methods that the game calls at the right moment: when a block is used, when an item is held, when a tick passes. Understanding how values go into a method and come out again is therefore essential.</p>
+<h2>Declaring and calling</h2>
+<pre data-java>public class Main {
+    static void greet() {
+        System.out.println("Hello from a method");
+    }
+
+    public static void main(String[] args) {
+        greet();
+        greet();
+    }
+}</pre>
+<p>The <strong>declaration</strong> describes the method: here <code>static void greet()</code> followed by its block. Writing a declaration does not run anything. The <strong>call</strong>, <code>greet();</code>, runs it. The program jumps into the method, executes its statements, and returns to the line after the call. The message appears twice. A method is declared inside a class but outside other methods, and the order of methods in the file does not matter.</p>
+<p>The word <code>static</code> lets <code>main</code> call the method without creating an object first. Lesson 1.2 explains objects, and there you will write methods without that word.</p>
+<h2>Parameters and arguments</h2>
+<p>Methods become flexible when you pass information in. A <strong>parameter</strong> is a variable listed in the declaration. An <strong>argument</strong> is the value supplied by the call. Arguments are matched to parameters by position, and their types must be compatible.</p>
+<pre data-java>public class Main {
+    static void describe(String name, int maxStack) {
+        System.out.println(name + " stacks to " + maxStack);
+    }
+
+    public static void main(String[] args) {
+        describe("Template Block", 16);
+        describe("Template Item", 1);
+    }
+}</pre>
+<p>Inside <code>describe</code>, the names <code>name</code> and <code>maxStack</code> behave like ordinary local variables that already hold a value. Swapping the two arguments is a compile error here, because a <code>String</code> cannot become an <code>int</code>. When two parameters share a type, the compiler cannot protect you, so give them clear names and check their order.</p>
+<h2>Returning a result</h2>
+<p>A method can hand a value back. Its <strong>return type</strong> is written before the name, and the <code>return</code> statement supplies the value. A method that returns nothing is declared <code>void</code>.</p>
+<pre data-java>public class Main {
+    static int stacksNeeded(int items) {
+        return (items + 63) / 64;
+    }
+
+    public static void main(String[] args) {
+        int stacks = stacksNeeded(130);
+        System.out.println(stacks);
+        System.out.println(stacksNeeded(64) + stacksNeeded(1));
+    }
+}</pre>
+<p>This prints <code>3</code> and then <code>2</code>. A call to a method that returns a value is an expression, so you can store it, compare it, join it to text or pass it to another method. The expression adds 63 before dividing so that any leftover items earn one more stack. Returning a value is different from printing it. Printing shows text to a person, while returning gives the program something it can keep using. A method that calculates is usually more useful if it returns and lets the caller decide what to print.</p>
+<p>Every possible path through a non-void method must end in a <code>return</code> or throw an exception, or the compiler rejects it.</p>
+<h2>Early returns</h2>
+<p><code>return</code> ends the method immediately. This lets you deal with special cases first and keep the main logic unindented. In a <code>void</code> method, write <code>return;</code> on its own.</p>
+<pre data-java>public class Main {
+    static String status(int fuel) {
+        if (fuel < 0) {
+            return "Invalid";
+        }
+        if (fuel == 0) {
+            return "Empty";
+        }
+        return "Running";
+    }
+
+    public static void main(String[] args) {
+        System.out.println(status(-1));
+        System.out.println(status(0));
+        System.out.println(status(7));
+    }
+}</pre>
+<p>The three lines are <code>Invalid</code>, <code>Empty</code> and <code>Running</code>. Checks placed at the top like this are often called <strong>guard clauses</strong>.</p>
+<h2>Java passes copies</h2>
+<p>Java always passes arguments <strong>by value</strong>: the parameter receives a copy. For a primitive, the copy is the number itself. For an object or array, the copy is the reference, the directions to the object. So a method cannot change the caller’s variable, but it can change the contents of an array that both references point to.</p>
+<pre data-java>public class Main {
+    static void change(int number, int[] values) {
+        number = 99;
+        values[0] = 99;
+    }
+
+    public static void main(String[] args) {
+        int count = 5;
+        int[] box = {5};
+        change(count, box);
+        System.out.println(count + " " + box[0]);
+    }
+}</pre>
+<p>The output is <code>5 99</code>. This explains many puzzles later, such as why changing an item stack inside a method is visible to the player, while reassigning a parameter is not.</p>
+<h2>Local scope</h2>
+<p>Parameters and variables declared inside a method are <strong>local</strong> to it. Another method cannot see them, and they are created afresh on each call. To share a result, return it. A variable declared in the class but outside every method is called a <strong>field</strong>, and it keeps its value between calls. Fields are part of the next lesson. Prefer parameters and return values where possible, since they make it obvious what a method depends on.</p>
+<h2>Overloading</h2>
+<p>Several methods may share a name when their parameter lists differ in number or type. This is <strong>overloading</strong>, and Java picks the version that fits the arguments. <code>println</code> is overloaded, which is why it accepts text, numbers and booleans. Changing only the return type is not enough.</p>
+<pre data-java>public class Main {
+    static int area(int side) {
+        return area(side, side);
+    }
+
+    static int area(int width, int length) {
+        return width * length;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(area(4));
+        System.out.println(area(4, 6));
+    }
+}</pre>
+<p>This prints <code>16</code> and <code>24</code>. The shorter version reuses the longer one, so the calculation lives in a single place.</p>
+<h2>The call stack and stack traces</h2>
+<p>When one method calls another, Java remembers where to come back to. These waiting calls form the <strong>call stack</strong>. If an exception occurs, Java prints a <strong>stack trace</strong>: the exception name, its message, and the chain of methods, newest first. Start at the top and look for the first line that names your own file, then follow the line number. Minecraft crash reports contain the same kind of trace, so this skill pays off directly. A method that calls itself is <strong>recursive</strong>. Without a stopping condition it fills the stack and fails with a <code>StackOverflowError</code>. A loop is usually the simpler choice at this stage.</p>
+<h2>Designing good methods</h2>
+<p>A good method does one job, and its name says which. Use a verb for actions, such as <code>printReport</code>, and a question form for booleans, such as <code>isBroken</code>. Keep the parameter list short. If you find yourself copying a block of code and changing one number, turn the number into a parameter. If you need a comment to introduce a section of a long method, that section is probably a method of its own. A comment starting with <code>/**</code> above a method documents it, and IntelliJ shows that text when you hover over a call.</p>
+<h2>Try it</h2>
+<p>Write a method that returns the larger of two numbers without <code>Math.max</code>, a method that sums an array, and a <code>boolean</code> method that says whether a template item is broken. Call each with ordinary and edge values. Then read your <code>main</code> aloud: it should sound like a short summary of the program.</p>
+<p><strong>You have finished the articles.</strong> Reply “confirm” in the course chat to unlock the quiz.</p>
+<a class="btn" href="#lesson-1-1d">Previous article</a></section>
+</main>
+<script>
+const order=["lesson-1-1","lesson-1-1b","lesson-1-1c","lesson-1-1d","lesson-1-1e"];let got=0;try{got=+localStorage.getItem("art")||(localStorage.getItem("a1")?1:0)}catch(e){}
+document.querySelectorAll("[data-unlock]").forEach(a=>a.addEventListener("click",()=>{got=Math.max(got,+a.dataset.unlock);try{localStorage.setItem("art",got)}catch(e){}}));
+document.querySelectorAll("pre").forEach(p=>{p.innerHTML=p.innerHTML.replace(/("(?:[^"\\\n]|\\.)*")|\b(public|class|static|void|final|int|long|float|double|boolean|char|String|var|new|if|else|for|while|switch|case|default|return|true|false|null)\b/g,(m,str)=>'<span class="'+(str?"s":"k")+'">'+m+"</span>")});
+function show(){const h=location.hash.slice(1),all=[...document.querySelectorAll("section")];let id=all.some(s=>s.id===h)?h:"home";const n=order.indexOf(id);if(n>got){location.hash=order[got];return}all.forEach(s=>s.hidden=s.id!==id);scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+</script></body></html>
